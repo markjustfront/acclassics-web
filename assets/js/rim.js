@@ -8,7 +8,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   var specs = (r.specs || []).filter(function (s) { return s && s[1]; });
   box.innerHTML = '<div class="rim-card">' +
-    '<p class="mag-kicker">Llanta de la setmana</p>' +
+    '<p class="mag-kicker">La llanta</p>' +
     '<div class="rim-row">' +
       (r.image ? '<figure class="rim-photo"><img src="' + esc(r.image) + '" alt="' + esc(r.alt || r.name) + '" loading="lazy" decoding="async" width="800" height="800"></figure>' : '') +
       '<div class="rim-info">' +

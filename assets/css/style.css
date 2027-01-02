@@ -2615,3 +2615,290 @@ h1.mag-masthead-brand {
   .rev-pair-cards > .rev-playlist { display: block; }
   .rev-pair-cards .rev-playlist-player iframe { height: 352px !important; }
 }
+
+/* ===== Revolucions: redisseny de revista (només revolucions.html, body.page-revolucions) ===== */
+.page-revolucions .rev-masthead {
+  padding: calc(var(--nav-h, 82px) + 44px) 20px 0;
+  background: linear-gradient(180deg, #efe8dc 0%, #f8f6f0 100%);
+  text-align: center;
+}
+.rev-masthead-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-bottom: 22px;
+  border-bottom: 3px double rgba(31, 24, 19, 0.55);
+}
+.rev-masthead-top {
+  margin: 0 0 10px;
+  font-family: var(--font-ui);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: #7a6136;
+}
+.rev-masthead-dot { margin: 0 10px; }
+.rev-masthead-brand {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(3.2rem, 11vw, 7.2rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--dark);
+  text-transform: none;
+}
+.page-revolucions .rev-masthead-issue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 18px 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #5a4a30;
+}
+.page-revolucions .rev-masthead-issue::before,
+.page-revolucions .rev-masthead-issue::after {
+  content: '';
+  flex: 0 1 120px;
+  height: 1px;
+  background: var(--gold);
+}
+
+/* Portada */
+.rev-cover {
+  padding: 40px 20px 24px;
+  background: #f8f6f0;
+}
+.rev-cover-article { max-width: 1140px; margin: 0 auto; }
+.rev-cover .month-teaser:empty { min-height: 320px; }
+.rev-cover-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 28px 44px;
+  align-items: center;
+}
+.rev-cover-hero { margin: 0; position: relative; }
+.rev-cover-hero img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  border-radius: 2px;
+  box-shadow: 0 18px 44px rgba(31, 24, 19, 0.18);
+}
+.rev-cover-hero .img-credit { padding: 6px 2px 0; }
+.rev-cover-copy { min-width: 0; }
+.rev-cover-title {
+  font-size: clamp(2rem, 3.4vw, 3rem) !important;
+  line-height: 1.04 !important;
+  text-transform: none !important;
+  text-wrap: balance;
+  margin-bottom: 16px !important;
+}
+.rev-cover-dek {
+  font-family: var(--font-serif);
+  font-size: 1.14rem;
+  line-height: 1.5;
+  -webkit-line-clamp: 6;
+  margin-bottom: 18px;
+}
+.rev-cover-copy .teaser-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 18px; }
+
+/* Cos de la revista */
+.rev-body {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 16px 20px 40px;
+}
+.rev-section { margin: 0 0 72px; }
+.rev-sec-head { margin: 0 0 22px; }
+.rev-sec-head--rule {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 18px;
+  border-top: 2px solid var(--dark);
+}
+.rev-sec-heading {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: var(--dark);
+  text-transform: none;
+}
+
+/* Banda sonora + La llanta */
+.rev-departments {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: stretch;
+  margin: 24px 0 72px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(31, 24, 19, 0.2);
+}
+.rev-departments > .rev-dept { margin: 0; max-width: none; min-width: 0; }
+.rev-departments .rim-week { margin-top: 0; }
+.rev-departments .mag-disc,
+.rev-departments .rim-card {
+  height: 100%;
+  padding: 26px 28px 24px;
+  border-top: 4px solid var(--gold);
+}
+.rev-departments .mag-disc .mag-kicker,
+.rev-departments .rim-card .mag-kicker {
+  font-size: 0.8rem;
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(31, 24, 19, 0.14);
+}
+.rev-departments .mag-disc-album { font-size: 1.8rem; }
+.rev-departments .mag-disc-row { grid-template-columns: 88px 1fr; gap: 18px; }
+.rev-departments .mag-disc-vinyl,
+.rev-departments .mag-disc-vinyl .radio-disc { width: 88px; height: 88px; }
+.rev-departments .rim-row { grid-template-columns: 180px 1fr; gap: 22px; }
+.rev-departments .rim-name { font-size: 1.5rem; }
+.rev-departments .rim-specs > div { grid-template-columns: 120px 1fr; }
+.rev-departments > #rimWeek[hidden],
+.rev-departments > #rimWeek:empty { display: none; }
+.rev-departments:has(> #rimWeek[hidden]),
+.rev-departments:has(> #rimWeek:empty) { grid-template-columns: minmax(0, 1fr); }
+
+/* Mercat */
+.rev-mercat {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 28px 44px;
+  align-items: start;
+  background: #fff;
+  border: 1px solid rgba(31, 24, 19, 0.1);
+  border-top: 4px solid var(--gold);
+  border-radius: 2px;
+  padding: 32px;
+  box-shadow: 0 12px 32px rgba(31, 24, 19, 0.06);
+}
+.rev-mercat--nophoto { grid-template-columns: minmax(0, 1fr); }
+.rev-mercat--nophoto .rev-sec-copy { max-width: 760px; }
+.rev-sec-photo { margin: 0; }
+.rev-sec-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 2px; background: #e8e2d4; }
+.rev-sec-photo .img-credit { padding: 6px 2px 0; }
+.rev-sec-title {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: var(--dark);
+  text-transform: none;
+  text-wrap: balance;
+}
+.rev-sec-dek {
+  margin: 0 0 18px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.18rem;
+  line-height: 1.45;
+  color: #4a4038;
+}
+.rev-sec-body p {
+  margin: 0 0 14px;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #2f2922;
+}
+.rev-sec-sources {
+  margin: 18px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(31, 24, 19, 0.14);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #6b5a3e;
+}
+.rev-sec-sources span { font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.72rem; }
+.rev-sec-sources a { color: #6b5a3e; text-decoration: underline; text-underline-offset: 2px; }
+.rev-sec-sources a:hover { color: var(--dark); }
+
+/* També en aquest número (Primer clàssic / Llegendes) */
+.rev-also-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 26px; }
+.rev-also-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.rev-also-card {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 24px 36px;
+  align-items: start;
+}
+.rev-also-grid--two .rev-also-card,
+.rev-also-card--nophoto { grid-template-columns: minmax(0, 1fr); }
+.rev-also-card--nophoto .rev-sec-copy { max-width: 760px; }
+
+/* Playlist i arxiu */
+.page-revolucions .rev-playlist { max-width: 760px; margin-left: 0; margin-right: 0; padding: 0; }
+.page-revolucions .rev-archive { margin-top: 0; }
+.page-revolucions .rev-archive .section-intro { margin: 16px 0 26px; }
+
+@media (max-width: 900px) {
+  .page-revolucions .rev-masthead { padding-top: calc(var(--nav-h, 70px) + 30px); }
+  .rev-cover { padding-top: 28px; }
+  .rev-cover-story,
+  .rev-departments,
+  .rev-mercat,
+  .rev-also-card,
+  .rev-also-grid--two { grid-template-columns: minmax(0, 1fr); }
+  .rev-departments { gap: 24px; margin-bottom: 52px; }
+  .rev-section { margin-bottom: 52px; }
+  .rev-mercat { padding: 22px 18px; }
+  .rev-departments .rim-row { grid-template-columns: 140px 1fr; }
+  .rev-cover-hero img { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 480px) {
+  .rev-masthead-top { letter-spacing: 0.18em; font-size: 0.68rem; }
+  .page-revolucions .rev-masthead-issue { gap: 12px; letter-spacing: 0.14em; font-size: 0.78rem; }
+  .rev-departments .mag-disc,
+  .rev-departments .rim-card { padding: 20px 18px 18px; }
+  .rev-departments .rim-row { grid-template-columns: 104px 1fr; gap: 14px; }
+  .rev-departments .rim-specs > div { grid-template-columns: 84px 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-revolucions *, .page-revolucions *::before, .page-revolucions *::after { transition: none !important; animation: none !important; }
+}
+/* Overrides de regles globals (h1/h2 i fotos de portada a tota l'amplada) */
+.page-revolucions .rev-masthead-brand { padding: 0; max-width: none; color: var(--dark); text-transform: none; }
+.page-revolucions .rev-cover .rev-cover-hero {
+  width: auto;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  grid-area: auto;
+}
+.page-revolucions .rev-cover .rev-cover-hero img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border-radius: 2px;
+  box-shadow: 0 18px 44px rgba(31, 24, 19, 0.18);
+}
+.page-revolucions .rev-cover .rev-cover-hero .img-credit { max-width: none; margin: 0; padding: 6px 2px 0; text-align: right; }
+.page-revolucions .rev-cover .rev-cover-copy { grid-area: auto; }
+.page-revolucions .rev-cover-title { text-align: left; margin-top: 0; }
+.page-revolucions .rev-sec-title,
+.page-revolucions .rev-sec-heading { text-transform: none; text-align: left; }
+.page-revolucions .rev-sec-heading { margin-bottom: 0; }
+.page-revolucions .rev-playlist .pod-h,
+.page-revolucions .rev-archive .rev-sec-heading { text-align: left; }
+@media (max-width: 900px) {
+  .page-revolucions .rev-cover .rev-cover-hero img { height: auto; min-height: 0; aspect-ratio: 4 / 3; }
+}
+.page-revolucions .rev-cover .rev-cover-hero { width: auto !important; max-width: 100% !important; }
+@media (max-width: 480px) {
+  .page-revolucions .rev-masthead-issue { white-space: nowrap; font-size: 0.74rem; }
+  .page-revolucions .rev-masthead-issue::before,
+  .page-revolucions .rev-masthead-issue::after { flex-basis: 40px; }
+}

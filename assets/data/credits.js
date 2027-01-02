@@ -1729,6 +1729,13 @@ window.imageCredits = {
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Espada_wheels.jpg",
     "file": "Lamborghini Espada wheels.jpg"
+  },
+  "images/revolucions/seccions/llegendes-sacco.webp": {
+    "author": "Charles from Port Chester, New York",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_500_SEC_(C126,_1983)_(54804326606).jpg",
+    "file": "Mercedes-Benz 500 SEC (C126, 1983) (54804326606).jpg"
   }
 };
 

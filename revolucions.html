@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Revolucions - AC Classics Montgrí</title>
-    <meta name="description" content="Revolucions: la revista setmanal d'AC Classics Montgrí, amb un clàssic i un vinil que fan parella cada setmana.">
+    <meta name="description" content="Revolucions, la revista d'AC Classics Montgrí: el clàssic de portada, la banda sonora, la llanta i les seccions Mercat, Primer clàssic i Llegendes.">
     <meta property="og:title" content="Revolucions - AC Classics Montgrí">
-    <meta property="og:description" content="Revolucions: la revista setmanal d'AC Classics Montgrí, amb un clàssic i un vinil que fan parella cada setmana.">
+    <meta property="og:description" content="Revolucions, la revista d'AC Classics Montgrí: el clàssic de portada, la banda sonora, la llanta i les seccions Mercat, Primer clàssic i Llegendes.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://acclassicsmontgri.es/images/hero.jpg">
     <meta name="theme-color" content="#1F1813">
@@ -24,7 +24,7 @@
     <script src="assets/js/consent.js" defer></script>
 </head>
 
-<body>
+<body class="page-revolucions">
     <div id="loader" class="loader" aria-hidden="true">
         <div class="loader-stage">
             <img class="loader-ring" src="images/loader-ring.webp" alt="" width="240" height="240" decoding="async" fetchpriority="high">
@@ -34,47 +34,46 @@
     </div>
 
     <main>
-    <!-- Poster header: same Revolucions poster as on Inici (#cotxe-mes), filled by the same code in month.js / podcast.js -->
-    <section id="cotxe-mes" class="home-weekly home-setmana mag-feature rev-poster" aria-labelledby="rev-title">
-        <div class="mag-feature-inner">
-            <div class="mag-feature-masthead">
-                <h1 id="rev-title" class="mag-masthead-brand">Revolucions</h1>
-                <p id="mes-title" class="mag-masthead-title mag-issue-line">Setmana</p>
-                <p class="mag-masthead-dek">Un clàssic i un vinil que fan parella. El mateix per a tothom durant tota la setmana.</p>
-            </div>
-            <div class="mag-feature-stage">
-                <div class="mag-feature-spread">
-                    <article class="mag-feature-car" aria-label="Cotxe de la setmana">
-                        <div id="monthTeaser" class="month-teaser"></div>
-                    </article>
-                    <aside class="mag-feature-aside" id="podDisc" aria-label="Disc de la setmana">
-                        <div id="homeDisc"></div>
-                    </aside>
-                </div>
-            </div>
+    <!-- Capçalera de revista: marca, número i setmana una sola vegada. El número i la setmana els omple month.js (#mes-title). -->
+    <div class="rev-masthead" role="banner" aria-labelledby="rev-title">
+        <div class="rev-masthead-inner">
+            <p class="rev-masthead-top"><span>AC Classics Montgrí</span><span class="rev-masthead-dot" aria-hidden="true">·</span><span>La revista del club</span></p>
+            <h1 id="rev-title" class="rev-masthead-brand">Revolucions</h1>
+            <p id="mes-title" class="rev-masthead-issue">Setmana</p>
         </div>
+    </div>
+
+    <!-- Portada: el cotxe del número, omplert per month.js (branca .rev-cover) -->
+    <section id="cotxe-mes" class="rev-cover" aria-label="Portada">
+        <article class="rev-cover-article">
+            <div id="monthTeaser" class="month-teaser"></div>
+        </article>
     </section>
 
-    <section id="radio" class="radio-page rev-after-poster">
-        <!-- El pòdcast (títol, intro, subscripcions, Properament, Últim episodi): tret de moment, 12 de desembre 2026.
-             El club no pujarà el pòdcast a Spotify per ara, només la revista al web. Es pot recuperar del git. -->
-        <!-- Llanta de la setmana (side card, PR #76): mount point kept after the lower pair was removed -->
-        <!-- Llanta de la setmana + playlist del club: una fila de dues columnes a pantalles amples, una columna al mòbil -->
-        <div class="rev-pair-cards">
-        <div class="rim-week rev-rim" id="rimWeek" aria-label="Llanta de la setmana"></div>
+    <div class="rev-body">
+        <!-- Banda sonora + La llanta: dues columnes a pantalles amples, una al mòbil -->
+        <div class="rev-departments">
+            <section class="rev-dept rev-dept-disc" id="podDisc" aria-label="Banda sonora">
+                <div id="homeDisc"></div>
+            </section>
+            <section class="rev-dept rev-dept-rim rim-week rev-rim" id="rimWeek" aria-label="La llanta"></section>
+        </div>
+
+        <!-- Mercat: cada número, sobre el cotxe de portada. Dades: assets/data/seccions.js · pinta: assets/js/seccions.js -->
+        <section class="rev-section rev-mercat-section" id="revMercat" aria-labelledby="rev-mercat-title" hidden></section>
+
+        <!-- Primer clàssic / Llegendes: s'alternen; es mostra la més recent -->
+        <section class="rev-section rev-also" id="revAlso" aria-labelledby="rev-also-title" hidden></section>
 
         <!-- Playlist del club (Spotify): l'URL surt de PODCAST.playlist (assets/data/podcast.js) i la pinta assets/js/podcast.js -->
-        <section class="rev-playlist" id="revPlaylist" aria-labelledby="rev-playlist-title" hidden></section>
-        </div>
+        <section class="rev-playlist rev-section" id="revPlaylist" aria-labelledby="rev-playlist-title" hidden></section>
 
-        <div class="revista-radio" aria-labelledby="revista-radio-title">
-            <h3 class="pod-h" id="revista-radio-title">La revista</h3>
-            <p class="section-intro">Cada setmana, un article sobre el cotxe de la setmana: història, fotos i el disc que hi fa parella.</p>
+        <section class="revista-radio rev-section rev-archive" aria-labelledby="revista-radio-title">
+            <div class="rev-sec-head rev-sec-head--rule"><h2 class="rev-sec-heading" id="revista-radio-title">La revista</h2></div>
+            <p class="section-intro">Tots els números de Revolucions: història, fotos i el disc que hi fa parella.</p>
             <div id="revistaListing" class="revista-index revista-index--compact"></div>
-        </div>
-
-        <!-- Episodis i «Segueix el pòdcast a Spotify»: trets de moment (vegeu el comentari de dalt). -->
-    </section>
+        </section>
+    </div>
     </main>
 
     <nav>
@@ -155,8 +154,10 @@
     <script src="assets/data/revista.js"></script>
     <script src="assets/js/revista.js"></script>
     <script src="assets/data/rim.js"></script>
+    <script src="assets/data/seccions.js"></script>
     <script src="assets/js/rim.js"></script>
     <script src="assets/js/month.js"></script>
+    <script src="assets/js/seccions.js"></script>
 </body>
 
 </html>
