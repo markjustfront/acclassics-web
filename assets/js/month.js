@@ -19,6 +19,7 @@
         'assets/data/cars/mercedes/ponton.js', // 14 de desembre 2026
         'assets/data/cars/volkswagen/golf-mk2.js', // 21 de desembre 2026
         'assets/data/cars/seat/600.js',        // 28 de desembre 2026
+        'assets/data/cars/mercedes/w124.js',   // 4 de gener 2027
     ];
     const SEED = 20261012;
     const MONTHS = ['gener', 'febrer', 'març', 'abril', 'maig', 'juny', 'juliol', 'agost', 'setembre', 'octubre', 'novembre', 'desembre'];
@@ -35,8 +36,9 @@
     // 21-22 Nov 2026: Renault 18 (Revolucions Nº 07) from Saturday. 28-29 Nov 2026: Opel Kadett B (Revolucions Nº 08) from Saturday.
     // 5-6 Dec 2026: Innocenti Mini (Revolucions Nº 09) from Saturday. 12-13 Dec 2026: Mercedes-Benz Ponton (Revolucions Nº 10) from Saturday.
     // 19-20 Dec 2026: Volkswagen Golf Mk2 (Revolucions Nº 11) from Saturday. 26-27 Dec 2026: SEAT 600 (Revolucions Nº 12) from Saturday.
-    // Months are 0-based here (10 = November, 11 = December).
-    const EARLY = ['2026-10-14', '2026-10-15', '2026-10-21', '2026-10-22', '2026-10-28', '2026-10-29', '2026-11-5', '2026-11-6', '2026-11-12', '2026-11-13', '2026-11-19', '2026-11-20', '2026-11-26', '2026-11-27'];
+    // 2-3 Jan 2027: Mercedes-Benz W124 (Revolucions Nº 13) from Saturday.
+    // Months are 0-based here (0 = January, 10 = November, 11 = December).
+    const EARLY = ['2026-10-14', '2026-10-15', '2026-10-21', '2026-10-22', '2026-10-28', '2026-10-29', '2026-11-5', '2026-11-6', '2026-11-12', '2026-11-13', '2026-11-19', '2026-11-20', '2026-11-26', '2026-11-27', '2027-0-2', '2027-0-3'];
     const weekIndex = d => {
         const early = EARLY.includes(`${d.year}-${d.month}-${d.day}`) ? 2 : 0;
         return Math.floor((Date.UTC(d.year, d.month, d.day + early) - START) / WEEK);

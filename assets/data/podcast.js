@@ -11,14 +11,14 @@ window.PODCAST = {
   launchDate: "2026-10-12",
   // Disc de la setmana: { month: "Setmana del 12 d'octubre", artist: "", album: "", year: 1975, song: "", cover: "", note: "", carYear: "" } or null
   discDelMes: {
-    month: "Setmana del 28 de desembre",
-    artist: "Joan Manuel Serrat",
-    album: "Mediterráneo",
-    year: 1971,
-    song: "Mediterráneo",
+    month: "Setmana del 4 de gener",
+    artist: "Dire Straits",
+    album: "Brothers in Arms",
+    year: 1985,
+    song: "Brothers in Arms",
     cover: "",
-    spotify: "https://open.spotify.com/album/7h6vVYPUiuDF6KKcqMdE72",
-    note: "Publicat el 1971 per Zafiro/Novola, l'any en què un de cada quatre cotxes del país era un SEAT 600. Dues icones nascudes a Barcelona que resumeixen el viatge d'estiu cap al mar."
+    spotify: "https://open.spotify.com/album/7jvcSnCnugLcisBCNBm60s",
+    note: "Publicat el maig del 1985, el mateix any en què el W124 va arribar als primers clients, «Brothers in Arms» acompanya amb la guitarra de Mark Knopfler els viatges llargs d’aquest Mercedes."
   },
   // Newest first. spotifyEpisode = "https://open.spotify.com/episode/XXXX"
   // Leave spotifyEpisode "" while an episode is not on Spotify yet: no player is shown,

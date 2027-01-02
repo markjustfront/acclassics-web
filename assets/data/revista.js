@@ -3,6 +3,19 @@
 // afegeix-hi una entrada en aquest array (la més nova, a dalt) i les fotos a images/revista/<id>/.
 window.revistaIndex = [
   {
+    id: 'n13-mercedes-w124',
+    num: 13,
+    title: 'Mercedes-Benz W124: l’elegància de fer les coses per durar',
+    standfirst: 'Presentat a Sevilla el novembre del 1984 i a les mans dels primers clients el gener del 1985, el W124 va substituir el W123. Va ser berlina, familiar, cupè i descapotable, i el 1993 va adoptar un nom que encara dura: Classe E.',
+    date: '2027-01-04',
+    dateLabel: 'Setmana del 4 de gener de 2027',
+    car: 'Mercedes-Benz W124',
+    carId: 89,
+    carFile: 'assets/data/cars/mercedes/w124.js',
+    hero: 'images/revista/n13-mercedes-w124/hero.jpg',
+    dataFile: 'assets/data/revista/n13-mercedes-w124.js'
+  },
+  {
     id: 'n12-seat-600',
     num: 12,
     title: "SEAT 600: la pilota de Barcelona que va posar un país sencer en moviment",
