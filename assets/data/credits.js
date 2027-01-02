@@ -1691,7 +1691,7 @@ window.imageCredits = {
   "images/revista/n13-mercedes-w124/hero.jpg": {
     "author": "OSX",
     "license": "Public domain",
-    "licenseUrl": "",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:1986-1989_Mercedes-Benz_300_E_(W124)_sedan_01.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:1986-1989_Mercedes-Benz_300_E_(W124)_sedan_01.jpg",
     "file": "1986-1989 Mercedes-Benz 300 E (W124) sedan 01.jpg"
   },
