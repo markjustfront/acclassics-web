@@ -1687,6 +1687,48 @@ window.imageCredits = {
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB_4,_Bj._1960,_linkes_Hinterrad(2008-06-28).JPG",
       "file": "Aston Martin DB 4, Bj. 1960, linkes Hinterrad(2008-06-28).JPG"
+  },
+  "images/revista/n13-mercedes-w124/hero.jpg": {
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:1986-1989_Mercedes-Benz_300_E_(W124)_sedan_01.jpg",
+    "file": "1986-1989 Mercedes-Benz 300 E (W124) sedan 01.jpg"
+  },
+  "images/revista/n13-mercedes-w124/familiar.jpg": {
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Mercedes-Benz_300_TE_(W124)_Estate_front_5.20.18.jpg",
+    "file": "1991 Mercedes-Benz 300 TE (W124) Estate front 5.20.18.jpg"
+  },
+  "images/revista/n13-mercedes-w124/coupe.jpg": {
+    "author": "Rutger van der Maar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W124_Coup%C3%A9_(C124)_(17427755131).jpg",
+    "file": "Mercedes-Benz W124 Coupé (C124) (17427755131).jpg"
+  },
+  "images/revista/n13-mercedes-w124/interior.jpg": {
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_500E_(W124)_interior.jpg",
+    "file": "Mercedes-Benz 500E (W124) interior.jpg"
+  },
+  "images/revista/n13-mercedes-w124/500e.jpg": {
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_E_500_LTD,_Techno-Classica_2018,_Essen_(IMG_9804).jpg",
+    "file": "Mercedes-Benz E 500 LTD, Techno-Classica 2018, Essen (IMG 9804).jpg"
+  },
+  "images/revolucions/llanta-campagnolo.webp": {
+    "author": "Klaus Nahr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Espada_wheels.jpg",
+    "file": "Lamborghini Espada wheels.jpg"
   }
 };
 
