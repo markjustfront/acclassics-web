@@ -172,7 +172,7 @@ function playlistUrl() {
   if (d.year) facts += '<li><span>Any</span>' + esc(d.year) + '</li>';
   if (song) facts += '<li><span>Tema</span>' + esc(song) + '</li>';
   box.innerHTML = '<div class="mag-disc">' +
-    '<p class="mag-kicker">Tamb\u00e9 aquesta setmana</p>' +
+    '<p class="mag-kicker">' + (document.body.classList.contains('page-revolucions') ? 'Banda sonora' : 'Tamb\u00e9 aquesta setmana') + '</p>' +
     '<div class="mag-disc-row">' +
       '<div class="mag-disc-vinyl" aria-hidden="true"><div class="radio-disc"></div></div>' +
       '<div class="mag-disc-titles">' +
@@ -204,7 +204,7 @@ function playlistUrl() {
   var src = 'https://open.spotify.com/embed/playlist/' + id + '?utm_source=generator';
   host.innerHTML =
     '<h3 class="pod-h" id="rev-playlist-title">La playlist de Revolucions</h3>' +
-    '<p class="section-intro">Totes les cançons dels discs de la setmana, número a número.</p>' +
+    '<p class="section-intro">Totes les cançons dels discs de Revolucions, número a número.</p>' +
     '<div class="rev-playlist-player">' +
       '<iframe title="La playlist de Revolucions a Spotify" src="' + esc(src) + '" width="100%" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" style="border:0;border-radius:12px"></iframe>' +
     '</div>' +

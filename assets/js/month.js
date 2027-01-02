@@ -148,6 +148,25 @@
             if (s.label === 'Potència') continue;
             if (!facts.some(f => f.label === s.label)) facts.push(s);
         }
+        if (opts && opts.cover) {
+            const art = opts.art;
+            const img = (art && art.hero) || c.image;
+            const head = (art && art.title) || (c.brand + ' ' + c.model);
+            const dek = (art && art.standfirst) || c.description || '';
+            return `
+                <div class="weekly-teaser mag-car rev-cover-story">
+                    <figure class="mag-car-hero rev-cover-hero"><img src="${esc(img)}" alt="${esc(c.brand + ' ' + c.model)}" decoding="async" fetchpriority="high">${credit(img)}</figure>
+                    <div class="teaser-body mag-car-copy rev-cover-copy">
+                        <p class="mag-kicker">Portada</p>
+                        <h2 class="mag-headline rev-cover-title">${esc(head)}</h2>
+                        ${dek ? `<p class="teaser-desc mag-dek rev-cover-dek">${esc(dek)}</p>` : ''}
+                        ${facts.length ? `<ul class="mag-facts">${facts.map(x => `<li><span>${esc(x.label)}</span>${esc(x.value)}</li>`).join('')}</ul>` : ''}
+                        <div class="teaser-actions">
+                            <a class="teaser-link" href="cotxes#historial">Números anteriors <span aria-hidden="true">→</span></a>
+                        </div>
+                    </div>
+                </div>`;
+        }
         if (opts && opts.magazine) {
             return `
                 <div class="weekly-teaser mag-car">
@@ -226,7 +245,9 @@
             }
             const omitTag = !!(pairTag || title);
             const magazine = !!teaser.closest('.mag-feature, .home-setmana, .mag-pair');
-            teaser.innerHTML = renderWeekTeaser(m, { omitTag, magazine });
+            // Revolucions (redisseny de revista): el cotxe és la història de portada.
+            const cover = !!teaser.closest('.rev-cover');
+            teaser.innerHTML = renderWeekTeaser(m, { omitTag, magazine, cover, art });
             if (art) {
                 const actions = teaser.querySelector('.teaser-actions');
                 if (actions) {
